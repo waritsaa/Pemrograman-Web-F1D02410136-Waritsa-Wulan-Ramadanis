@@ -1,79 +1,43 @@
 <!DOCTYPE html>
-<html lang="id">
+<html>
 <head>
 <link rel="stylesheet" href="style.css">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tambah Review Buku</title>
+<title>Tambah Review</title>
 </head>
 
 <body>
 
-<header>
-<p class="title">Tambah Review Buku</p>
-<p class="center">Bagikan pengalaman membaca buku favoritmu.</p>
-</header>
-
 <nav>
-<a href="index.html">Home</a>
-<a href="page2.html">Tambah Review</a>
+<a href="index.php">Home</a>
 </nav>
 
-<main class="container">
+<div class="container">
 
-<section>
+<form action="proses.php" method="POST" onsubmit="return tanya()">
 
 <h2>Form Review Buku</h2>
 
-<form>
+<input type="text" name="nama" placeholder="Nama" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="judul" placeholder="Judul Buku" required>
+<input type="date" name="tanggal" required>
+<input type="number" name="rating" min="1" max="5" required>
 
-<label for="nama">Nama:</label><br>
-<input type="text" id="nama" name="nama" required placeholder="Masukkan nama lengkap"><br><br>
+<textarea name="komentar" placeholder="Komentar"></textarea>
 
-<label for="email">Email:</label><br>
-<input type="email" id="email" name="email" required><br><br>
-
-<label>Judul Buku:</label><br>
-<input type="text"><br><br>
-
-<label>Tanggal Membaca:</label><br>
-<input type="date"><br><br>
-
-<label>Rating (1 sampai 5):</label><br>
-<input type="number" min="1" max="5"><br><br>
-
-<label>Komentar:</label><br>
-<textarea rows="3" cols="40"></textarea><br><br>
-
-<label>Genre Buku:</label><br>
-
-<select>
+<select name="genre">
 <option>Romance</option>
 <option>Fantasy</option>
 <option>Sejarah</option>
 </select>
 
-<br><br>
-
 <input type="submit" value="Kirim Review">
 
 </form>
 
-</section>
+</div>
 
-</main>
-
-<footer>
-
-<h3>Identitas Pembuat</h3>
-
-<p>
-Nama: Waritsa Wulan Ramadanis<br>
-NIM: F1D02410136<br>
-Kelas: B
-</p>
-
-</footer>
+<script src="script.js"></script>
 
 </body>
 </html>
